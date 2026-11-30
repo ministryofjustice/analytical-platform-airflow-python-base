@@ -56,6 +56,14 @@ apt-get install --yes \
   "apt=2.8.4ubuntu0.1" \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "libapt-pkg6.0t64=2.8.4ubuntu0.1" \
+  "binutils=2.42-4ubuntu2.11" \
+  "binutils-common=2.42-4ubuntu2.11" \
+  "binutils-x86-64-linux-gnu=2.42-4ubuntu2.11" \
+  "libbinutils=2.42-4ubuntu2.11" \
+  "libctf-nobfd0=2.42-4ubuntu2.11" \
+  "libctf0=2.42-4ubuntu2.11" \
+  "libgprofng0=2.42-4ubuntu2.11" \
+  "libsframe1=2.42-4ubuntu2.11" \
   "ca-certificates=20260816ubuntu0.24.04.2" \
   "curl=8.5.0-2ubuntu10.16" \
   "libbrotli1=1.1.0-2ubuntu0.1" \
