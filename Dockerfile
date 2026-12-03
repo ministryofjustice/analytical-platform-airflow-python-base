@@ -64,7 +64,7 @@ apt-get install --yes \
   "libctf0=2.42-4ubuntu2.11" \
   "libgprofng0=2.42-4ubuntu2.11" \
   "libsframe1=2.42-4ubuntu2.11" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "libbrotli1=1.1.0-2ubuntu0.1" \
   "libcurl3t64-gnutls=8.5.0-2ubuntu10.16" \
@@ -89,11 +89,11 @@ apt-get install --yes \
   "libsasl2-2=2.1.28+dfsg1-5ubuntu3.2" \
   "libsasl2-modules=2.1.28+dfsg1-5ubuntu3.2" \
   "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2" \
-  "libssl3t64=3.0.13-0ubuntu3.16" \
+  "libssl3t64=3.0.13-0ubuntu3.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
   "ncurses-bin=6.4+20240113-1ubuntu2.2" \
-  "openssl=3.0.13-0ubuntu3.16" \
+  "openssl=3.0.13-0ubuntu3.18" \
   "openssh-client=1:9.6p1-3ubuntu13.20" \
   "perl=5.38.2-3.2ubuntu0.7" \
   "perl-base=5.38.2-3.2ubuntu0.7" \
