@@ -106,7 +106,13 @@ apt-get install --yes \
   "libpython3.12-stdlib=3.12.3-1ubuntu0.18" \
   "libpython3.12t64=3.12.3-1ubuntu0.18" \
   "python3-pip=24.0+dfsg-1ubuntu1.3" \
-  "unzip=6.0-28ubuntu4.1"
+  "util-linux=2.39.3-9ubuntu6.7" \
+  "bsdutils=1:2.39.3-9ubuntu6.7" \
+  "libblkid1=2.39.3-9ubuntu6.7" \
+  "libmount1=2.39.3-9ubuntu6.7" \
+  "libsmartcols1=2.39.3-9ubuntu6.7" \
+  "libuuid1=2.39.3-9ubuntu6.7" \
+  "mount=2.39.3-9ubuntu6.7"
 
 
 apt-get clean --yes
