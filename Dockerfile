@@ -72,7 +72,7 @@ apt-get install --yes \
   "git=1:2.43.0-1ubuntu7.5" \
   "git-man=1:2.43.0-1ubuntu7.5" \
   "gzip=1.12-1ubuntu3.2" \
-  "gpg=2.4.4-2ubuntu17.4" \
+  "gpg=2.4.4-2ubuntu17.6" \
   "unzip=6.0-28ubuntu4.1" \
   "jq=1.7.1-3ubuntu0.24.04.3" \
   "libjq1=1.7.1-3ubuntu0.24.04.3" \
