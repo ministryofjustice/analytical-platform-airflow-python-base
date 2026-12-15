@@ -72,7 +72,8 @@ apt-get install --yes \
   "git=1:2.43.0-1ubuntu7.5" \
   "git-man=1:2.43.0-1ubuntu7.5" \
   "gzip=1.12-1ubuntu3.2" \
-  "gpg=2.4.4-2ubuntu17.6" \
+  "gpg=2.4.4-2ubuntu17.7" \
+  "gpgconf=2.4.4-2ubuntu17.7" \
   "unzip=6.0-28ubuntu4.1" \
   "jq=1.7.1-3ubuntu0.24.04.3" \
   "libjq1=1.7.1-3ubuntu0.24.04.3" \
@@ -114,7 +115,29 @@ apt-get install --yes \
   "libmount1=2.39.3-9ubuntu6.7" \
   "libsmartcols1=2.39.3-9ubuntu6.7" \
   "libuuid1=2.39.3-9ubuntu6.7" \
-  "mount=2.39.3-9ubuntu6.7"
+  "mount=2.39.3-9ubuntu6.7" \
+  "cpp-13=13.3.0-6ubuntu2~24.04.2" \
+  "cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "g++-13=13.3.0-6ubuntu2~24.04.2" \
+  "g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "gcc-13=13.3.0-6ubuntu2~24.04.2" \
+  "gcc-13-base=13.3.0-6ubuntu2~24.04.2" \
+  "gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "libgcc-13-dev=13.3.0-6ubuntu2~24.04.2" \
+  "libstdc++-13-dev=13.3.0-6ubuntu2~24.04.2" \
+  "gcc-14-base=14.2.0-4ubuntu2~24.04.2" \
+  "libasan8=14.2.0-4ubuntu2~24.04.2" \
+  "libatomic1=14.2.0-4ubuntu2~24.04.2" \
+  "libcc1-0=14.2.0-4ubuntu2~24.04.2" \
+  "libgcc-s1=14.2.0-4ubuntu2~24.04.2" \
+  "libgomp1=14.2.0-4ubuntu2~24.04.2" \
+  "libhwasan0=14.2.0-4ubuntu2~24.04.2" \
+  "libitm1=14.2.0-4ubuntu2~24.04.2" \
+  "liblsan0=14.2.0-4ubuntu2~24.04.2" \
+  "libquadmath0=14.2.0-4ubuntu2~24.04.2" \
+  "libstdc++6=14.2.0-4ubuntu2~24.04.2" \
+  "libtsan2=14.2.0-4ubuntu2~24.04.2" \
+  "libubsan1=14.2.0-4ubuntu2~24.04.2"
 
 
 apt-get clean --yes
