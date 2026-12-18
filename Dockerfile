@@ -83,7 +83,7 @@ apt-get install --yes \
   "libgnutls30t64=3.8.3-1.1ubuntu3.6" \
   "libncursesw6=6.4+20240113-1ubuntu2.2" \
   "libtinfo6=6.4+20240113-1ubuntu2.2" \
-  "libperl5.38t64=5.38.2-3.2ubuntu0.7" \
+  "libperl5.38t64=5.38.2-3.2ubuntu0.8" \
   "libc-bin=2.39-0ubuntu8.13" \
   "libc-dev-bin=2.39-0ubuntu8.13" \
   "libc-devtools=2.39-0ubuntu8.13" \
@@ -94,13 +94,15 @@ apt-get install --yes \
   "libsasl2-modules-db=2.1.28+dfsg1-5ubuntu3.2" \
   "libssl3t64=3.0.13-0ubuntu3.18" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
+  "login=1:4.13+dfsg1-4ubuntu3.4" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
   "ncurses-bin=6.4+20240113-1ubuntu2.2" \
   "openssl=3.0.13-0ubuntu3.18" \
   "openssh-client=1:9.6p1-3ubuntu13.20" \
-  "perl=5.38.2-3.2ubuntu0.7" \
-  "perl-base=5.38.2-3.2ubuntu0.7" \
-  "perl-modules-5.38=5.38.2-3.2ubuntu0.7" \
+  "passwd=1:4.13+dfsg1-4ubuntu3.4" \
+  "perl=5.38.2-3.2ubuntu0.8" \
+  "perl-base=5.38.2-3.2ubuntu0.8" \
+  "perl-modules-5.38=5.38.2-3.2ubuntu0.8" \
   "python3.12=3.12.3-1ubuntu0.18" \
   "python3.12-dev=3.12.3-1ubuntu0.18" \
   "python3.12-minimal=3.12.3-1ubuntu0.18" \
