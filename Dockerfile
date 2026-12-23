@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -23,7 +23,7 @@ ENV CONTAINER_USER="analyticalplatform" \
     CUDA_VERSION="13.5.0" \
     NVIDIA_DISABLE_REQUIRE="true" \
     NVIDIA_CUDA_COMPAT_VERSION="620.70.10-1ubuntu1" \
-    NVIDIA_CUDA_CUDART_VERSION="13.5.37-1" \
+    NVIDIA_CUDA_CUDART_VERSION="13.5.76-1" \
     NVIDIA_VISIBLE_DEVICES="all" \
     NVIDIA_DRIVER_CAPABILITIES="compute,utility" \
     UV_VERSION="0.13.10" \
@@ -71,12 +71,17 @@ apt-get install --yes \
   "libcurl4t64=8.5.0-2ubuntu10.17" \
   "git=1:2.43.0-1ubuntu7.5" \
   "git-man=1:2.43.0-1ubuntu7.5" \
+  "krb5-locales=1.20.1-6ubuntu2.13" \
+  "libgssapi-krb5-2=1.20.1-6ubuntu2.13" \
+  "libk5crypto3=1.20.1-6ubuntu2.13" \
+  "libkrb5-3=1.20.1-6ubuntu2.13" \
+  "libkrb5support0=1.20.1-6ubuntu2.13" \
   "gzip=1.12-1ubuntu3.2" \
   "gpg=2.4.4-2ubuntu17.7" \
   "gpgconf=2.4.4-2ubuntu17.7" \
   "unzip=6.0-28ubuntu4.1" \
-  "jq=1.7.1-3ubuntu0.24.04.3" \
-  "libjq1=1.7.1-3ubuntu0.24.04.3" \
+  "jq=1.7.1-3ubuntu0.24.04.4" \
+  "libjq1=1.7.1-3ubuntu0.24.04.4" \
   "libaom3=3.8.2-2ubuntu0.2" \
   "libexpat1=2.6.1-2ubuntu0.9" \
   "libexpat1-dev=2.6.1-2ubuntu0.9" \
@@ -119,12 +124,12 @@ apt-get install --yes \
   "libuuid1=2.39.3-9ubuntu6.7" \
   "mount=2.39.3-9ubuntu6.7" \
   "cpp-13=13.3.0-6ubuntu2~24.04.2" \
-  "cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
   "g++-13=13.3.0-6ubuntu2~24.04.2" \
-  "g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
   "gcc-13=13.3.0-6ubuntu2~24.04.2" \
   "gcc-13-base=13.3.0-6ubuntu2~24.04.2" \
-  "gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
+  "gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
   "libgcc-13-dev=13.3.0-6ubuntu2~24.04.2" \
   "libstdc++-13-dev=13.3.0-6ubuntu2~24.04.2" \
   "gcc-14-base=14.2.0-4ubuntu2~24.04.2" \

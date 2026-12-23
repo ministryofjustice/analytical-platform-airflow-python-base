@@ -57,7 +57,7 @@ commandTests:
   - name: "cuda runtime"
     command: "dpkg"
     args: ["--status", "cuda-cudart-13-5"]
-    expectedOutput: ["Version: 13.5.37-1"]
+    expectedOutput: ["Version: 13.5.76-1"]
 
   - name: "cuda compatibility"
     command: "dpkg"
