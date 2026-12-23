@@ -124,12 +124,12 @@ apt-get install --yes \
   "libuuid1=2.39.3-9ubuntu6.7" \
   "mount=2.39.3-9ubuntu6.7" \
   "cpp-13=13.3.0-6ubuntu2~24.04.2" \
-  "cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
+  "cpp-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
   "g++-13=13.3.0-6ubuntu2~24.04.2" \
-  "g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
+  "g++-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
   "gcc-13=13.3.0-6ubuntu2~24.04.2" \
   "gcc-13-base=13.3.0-6ubuntu2~24.04.2" \
-  "gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2cross1" \
+  "gcc-13-x86-64-linux-gnu=13.3.0-6ubuntu2~24.04.2" \
   "libgcc-13-dev=13.3.0-6ubuntu2~24.04.2" \
   "libstdc++-13-dev=13.3.0-6ubuntu2~24.04.2" \
   "gcc-14-base=14.2.0-4ubuntu2~24.04.2" \
