@@ -83,6 +83,9 @@ apt-get install --yes \
   "jq=1.7.1-3ubuntu0.24.04.4" \
   "libjq1=1.7.1-3ubuntu0.24.04.4" \
   "libaom3=3.8.2-2ubuntu0.2" \
+  "libheif1=1.17.6-1ubuntu4.12" \
+  "libheif-plugin-aomdec=1.17.6-1ubuntu4.12" \
+  "libheif-plugin-aomenc=1.17.6-1ubuntu4.12" \
   "libexpat1=2.6.1-2ubuntu0.10" \
   "libexpat1-dev=2.6.1-2ubuntu0.10" \
   "libgnutls30t64=3.8.3-1.1ubuntu3.6" \
